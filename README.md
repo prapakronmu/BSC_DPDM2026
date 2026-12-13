@@ -1,2 +1,4 @@
 # BSC_DPDM2026
-Prapakron Meesai รหัสนักศึกษา 673020045-9 
+Prapakron Meesai
+ประภากร มีใส
+รหัสนักศึกษา 673020045-9 
